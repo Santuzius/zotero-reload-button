@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "reload-button@santuzius.github.io": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/Santuzius/zotero-reload-button/releases/download/v0.1.0/zotero-reload-button.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
