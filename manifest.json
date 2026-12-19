@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Reload Button",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Adds a reader toolbar button that reloads a linked file from disk",
   "author": "Alexander Menzel",
   "homepage_url": "https://github.com/Santuzius/zotero-reload-button",
